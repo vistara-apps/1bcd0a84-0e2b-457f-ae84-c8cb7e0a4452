@@ -1,0 +1,14 @@
+{
+  "name": "BaseCrafter",
+  "description": "BaseCrafter is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://1bcd0a84-0e2b-457f-ae84-c8cb7e0a4452.vistara.dev",
+  "properties": {
+    "app": {
+      "name": "BaseCrafter",
+      "description": "BaseCrafter is a Base Mini App built with Zara.",
+      "url": "https://1bcd0a84-0e2b-457f-ae84-c8cb7e0a4452.vistara.dev",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}
